@@ -1,0 +1,17 @@
+# === Shared Dependencies ===
+yt-dlp>=2024.4.14
+validators>=0.20.0
+python-dotenv>=1.0.1
+
+# === Discord Bot ===
+discord.py>=2.3.2
+# If you prefer Nextcord, comment out the line above and use:
+# nextcord>=2.5.0
+
+# === Telegram Bot ===
+python-telegram-bot>=20.7
+aiofiles>=23.2.1
+
+# === Optional Enhancements ===
+# for logging and async tasks
+aiohttp>=3.9.5
